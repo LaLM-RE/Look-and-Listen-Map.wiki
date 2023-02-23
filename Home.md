@@ -1,6 +1,6 @@
 Welcome to the Look-and-Listen-Map wiki!
 
-Mögliche nächste Schritte:
+Mögliche nächste Schritte für die Demo:
 - Daten aus Datei auslesen
 - Zwei-Wort-Kommandos annehmen
 - Alle debugging-Anzeigen rausnehmen
